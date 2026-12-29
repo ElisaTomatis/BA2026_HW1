@@ -1,0 +1,23 @@
+N items - N orders - N machines
+3 7 2
+Quantity per item
+2 3 2
+Prod Time
+8 6 8
+Due dates
+8 6 26 26 24 22 22
+Setup Times
+0 2 4 6 0 2 6 2 0
+Priority
+1 1 1 1 1 1 1
+
+
+Macchina A	Macchina B	T	S
+0-1-1-1		0-2-2		10	6
+0-0-1		2-2-1-1		14	4
+0-0		2-2-1-1-1	24	2
+2-2		0-0-1-1-1
+
+
+ord_item = [0 0 1 1 1 2 2]
+index =    [0 1 2 3 4 5 6]
